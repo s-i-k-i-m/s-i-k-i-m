@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="850" height="240" role="img" aria-label="Farbod (@s-i-k-i-m) — Systems Builder Banner">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06090e" />
+      <stop offset="50%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#07120e" />
+    </linearGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="52%" r="46%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#00FF9C" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e6edf3" />
+      <stop offset="50%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#00FF9C" />
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00FF9C" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="cyberGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00FF9C" stroke-width="0.6" stroke-opacity="0.06" />
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="1" stroke-opacity="0.22" />
+    </pattern>
+
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="846" height="236" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Layers -->
+    <rect x="2" y="2" width="846" height="236" rx="14" fill="url(#heroBg)" />
+    <rect x="2" y="2" width="846" height="236" fill="url(#cyberGrid)" />
+    <ellipse cx="425" cy="122" rx="330" ry="105" fill="url(#coreGlow)" />
+    <rect x="2" y="2" width="846" height="236" fill="url(#scanlines)" />
+
+    <!-- Animated Scan Beam -->
+    <rect x="0" y="-36" width="850" height="36" fill="url(#scanGrad)">
+      <animate attributeName="y" values="-36;240" dur="6s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Top Terminal Bar -->
+    <rect x="2" y="2" width="846" height="50" fill="#0b1016" fill-opacity="0.72" />
+    <line x1="18" y1="52" x2="832" y2="52" stroke="#183629" stroke-width="1" />
+
+    <!-- Window Controls -->
+    <circle cx="34" cy="34" r="5" fill="#ff5f56" fill-opacity="0.88" />
+    <circle cx="52" cy="34" r="5" fill="#ffbd2e" fill-opacity="0.88" />
+    <circle cx="70" cy="34" r="5" fill="#00FF9C" fill-opacity="0.92" />
+
+    <!-- Terminal Path -->
+    <text x="90" y="38" class="mono" font-size="12" fill="#8b949e">
+      [<tspan fill="#00FF9C" font-weight="700">root@farbod</tspan>] :: <tspan fill="#c9d1d9">~/s-i-k-i-m</tspan>
+    </text>
+
+    <!-- Live Status Beacon -->
+    <circle cx="646" cy="34" r="4" fill="none" stroke="#00FF9C" stroke-width="1.5">
+      <animate attributeName="r" values="4;10" dur="2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="646" cy="34" r="3.5" fill="#00FF9C" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="662" y="38" class="mono" font-size="11.5" font-weight="600" fill="#00FF9C" letter-spacing="1.1">
+      ACCESS: GRANTED
+    </text>
+
+    <!-- Left Telemetry Flank -->
+    <g class="mono" font-size="10" fill="#3fb950" fill-opacity="0.6">
+      <text x="32" y="92">SYS.CORE :: <tspan fill="#8b949e">RUST / STD</tspan></text>
+      <text x="32" y="112">KERNEL   :: <tspan fill="#8b949e">INITRAMFS</tspan></text>
+      <text x="32" y="132">LOCALE   :: <tspan fill="#8b949e">FA_IR + EN</tspan></text>
+      <text x="32" y="152">VERIFY   :: <tspan fill="#8b949e">SHA-256</tspan></text>
+    </g>
+
+    <!-- Right Telemetry Flank -->
+    <g class="mono" font-size="10" fill="#3fb950" fill-opacity="0.6" text-anchor="end">
+      <text x="818" y="92"><tspan fill="#8b949e">SOKHO</tspan> :: SHELL</text>
+      <text x="818" y="112"><tspan fill="#8b949e">NEONVOID</tspan> :: ARCH</text>
+      <text x="818" y="132"><tspan fill="#8b949e">SIKIM-OS</tspan> :: DEBIAN</text>
+      <text x="818" y="152"><tspan fill="#8b949e">ZERO-BLOAT</tspan> :: MODE</text>
+    </g>
+
+    <!-- Main Center Hero -->
+    <text x="425" y="118" class="mono" font-size="46" font-weight="800" letter-spacing="10" text-anchor="middle" fill="url(#titleGrad)" filter="url(#neonGlow)">
+      FARBOD
+    </text>
+
+    <!-- Tagline Pill -->
+    <rect x="210" y="138" width="430" height="28" rx="14" fill="#081a13" fill-opacity="0.92" stroke="#00FF9C" stroke-opacity="0.45" stroke-width="1" />
+    <text x="425" y="156" class="mono" font-size="11.2" font-weight="600" letter-spacing="1.4" text-anchor="middle" fill="#00FF9C">
+      @s-i-k-i-m  ·  FROM-SCRATCH SYSTEMS  ·  RUST &amp; LINUX
+    </text>
+
+    <!-- Bottom Circuit Trace -->
+    <path id="circuitPath" d="M 36 202 L 210 202 L 224 192 L 626 192 L 640 202 L 814 202" fill="none" stroke="#163529" stroke-width="1.5" />
+    <circle cx="36" cy="202" r="2.5" fill="#00FF9C" fill-opacity="0.65" />
+    <circle cx="814" cy="202" r="2.5" fill="#00FF9C" fill-opacity="0.65" />
+    <circle cx="425" cy="192" r="2.5" fill="#00FF9C" filter="url(#softGlow)" />
+
+    <!-- Animated Data Pulses Along Circuit Path -->
+    <circle r="2.5" fill="#00FF9C" filter="url(#softGlow)">
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M 36 202 L 210 202 L 224 192 L 626 192 L 640 202 L 814 202" />
+    </circle>
+    <circle r="2" fill="#58a6ff" filter="url(#softGlow)">
+      <animateMotion dur="5.2s" repeatCount="indefinite" path="M 814 202 L 640 202 L 626 192 L 224 192 L 210 202 L 36 202" />
+    </circle>
+  </g>
+
+  <!-- Outer Frame & HUD Corner Brackets -->
+  <rect x="2" y="2" width="846" height="236" rx="14" fill="none" stroke="#183629" stroke-width="1.5" />
+  <g fill="none" stroke="#00FF9C" stroke-width="2.5" stroke-linecap="round" filter="url(#softGlow)">
+    <path d="M 30 14 L 14 14 L 14 30" />
+    <path d="M 820 14 L 836 14 L 836 30" />
+    <path d="M 30 226 L 14 226 L 14 210" />
+    <path d="M 820 226 L 836 226 L 836 210" />
+  </g>
+</svg>
