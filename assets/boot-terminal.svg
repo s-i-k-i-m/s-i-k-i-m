@@ -46,22 +46,22 @@
     </text>
 
     <text x="28" y="90">
-      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  kernel     :: </tspan><tspan fill="#e6edf3">custom-linux + BusyBox + C init</tspan>
+      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  kernel     :: </tspan><tspan fill="#e6edf3">myos-3 (x86 C+ASM) · custom-linux</tspan>
     </text>
     <text x="28" y="112">
-      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  shell      :: </tspan><tspan fill="#00FF9C">sokho-shell (from-scratch Rust)</tspan>
+      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  shell      :: </tspan><tspan fill="#00FF9C">sokho-shell v1.0 (zero-dep Rust)</tspan>
     </text>
     <text x="28" y="134">
-      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  pkg_mgr    :: </tspan><tspan fill="#e6edf3">sokho-package-manager (SHA-256)</tspan>
+      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  tools      :: </tspan><tspan fill="#e6edf3">sokho-pkg · sokho-finder · cursor</tspan>
     </text>
     <text x="28" y="156">
-      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  distros    :: </tspan><tspan fill="#e6edf3">neonvoid-linux · sikim-os · debian</tspan>
+      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  distros    :: </tspan><tspan fill="#e6edf3">yoru-os · airchat-os · neonvoid</tspan>
     </text>
     <text x="28" y="178">
-      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  languages  :: </tspan><tspan fill="#58a6ff">Rust · C · Shell · C# · Python</tspan>
+      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  languages  :: </tspan><tspan fill="#58a6ff">Rust · C · Go · Python · JS · sh</tspan>
     </text>
     <text x="28" y="200">
-      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  locale     :: </tspan><tspan fill="#e6edf3">en_US.UTF-8 + fa_IR.UTF-8 (RTL)</tspan>
+      <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  games      :: </tspan><tspan fill="#e6edf3">shahre-farsh (Three) · the-facility</tspan>
     </text>
     <text x="28" y="222">
       <tspan fill="#00FF9C" font-weight="700">[ OK ]</tspan><tspan fill="#8b949e">  aesthetic  :: </tspan><tspan fill="#00FF9C">#00FF9C on #0d1117 // zero bloat</tspan>
