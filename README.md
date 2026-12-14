@@ -4,7 +4,7 @@
 
 <br />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2600&pause=900&color=00FF9C&center=true&vCenter=true&width=720&lines=root%40farbod%3A~%23+.%2Fboot.sh+--from-scratch;Rust+(std-first)+%2B+C%2FASM+%2B+Go+%2B+Linux+ISOs;Shells%2C+x86+Kernels%2C+OSINT+%26+PSX+Horror+Games;Persian-first+open+source+(fa_IR+%2F+RTL+%2F+Vazirmatn))](https://github.com/s-i-k-i-m)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2600&pause=900&color=00FF9C&center=true&vCenter=true&width=720&lines=root%40farbod%3A~%23+.%2Fboot.sh+--from-scratch;Rust+(std-first)+%2B+C%2FASM+%2B+Go+%2B+Linux+ISOs;Shells%2C+x86+Kernels%2C+OpenWrt%2C+OSINT+%26+PSX+Horror;Persian-first+open+source+(fa_IR+%2F+RTL+%2F+Vazirmatn))](https://github.com/s-i-k-i-m)
 
 [![GitHub](https://img.shields.io/badge/GitHub-@s--i--k--i--m-0d1117?style=for-the-badge&logo=github&logoColor=00FF9C)](https://github.com/s-i-k-i-m)
 [![Profile Views](https://komarev.com/ghpvc/?username=s-i-k-i-m&label=VIEWS&color=00FF9C&style=for-the-badge&labelColor=0d1117)](https://github.com/s-i-k-i-m)
@@ -30,12 +30,12 @@
 
 ## 🕵️ `whoami`
 
-**A builder who writes systems from scratch.** No heavy frameworks, no runtime magic, no *"works on my machine"* — just parsers, shells, x86 kernels, appliance OSes, package managers, OSINT tooling, and lo-fi horror prototypes crafted by hand and shipped clean.
+**A builder who writes systems from scratch.** No heavy frameworks, no runtime magic, no *"works on my machine"* — just parsers, shells, x86 kernels, router portals, appliance OSes, package managers, custom archive formats, OSINT tooling, and lo-fi horror prototypes crafted by hand and shipped clean.
 
 - 🦀 **Rust-first.** Zero-dependency `std` + Win32 FFI when possible — if it compiles cleanly, it ships cleanly.
-- 🧠 **OS & Kernel hacker.** From a 32-bit x86 ring-3 kernel in C & Assembly (`myos-3`) to Alpine Wi-Fi appliances (`airchat-os`), Arch+Hyprland (`yoru-os`), COSMIC (`neonvoid-linux`), and Debian ISOs (`sikim-os`).
-- 🐚 **Shell & Tooling author.** Wrote [`sokho-shell`](https://github.com/s-i-k-i-m/sokho-shell) (`std`-only Win32 shell with themes & ghost suggestions), [`sokho-package-manager`](https://github.com/s-i-k-i-m/sokho-package-manager), and [`sokho-finder`](https://github.com/s-i-k-i-m/sokho-finder).
-- 🎮 **Indie Horror & Desktop.** Building PSX lo-fi horror prototypes in Three.js (`shahre-farsh-basement`) & Godot 4 (`the-facility-horror`), plus Windows utilities (`os-cursor-studio`).
+- 🧠 **OS & Kernel hacker.** From a 32-bit x86 ring-3 kernel in C & Assembly (`myos-3`) to Alpine Wi-Fi appliances (`airchat-os`), Arch+Hyprland (`yoru-os`), COSMIC (`neonvoid-linux`), OpenWrt portals (`openwrt-captive-portal`), and Debian ISOs (`sikim-os`).
+- 🐚 **Shell & Tooling author.** Built [`sokho-shell`](https://github.com/s-i-k-i-m/sokho-shell) (`std`-only Win32 shell), [`sokho-package-manager`](https://github.com/s-i-k-i-m/sokho-package-manager) (CLI + native Win32 GUI), [`sokho-finder`](https://github.com/s-i-k-i-m/sokho-finder), and [`shrink`](https://github.com/s-i-k-i-m/shrink) (custom `.shrink` container format).
+- 🎮 **Indie Horror & Experiments.** Building PSX lo-fi horror prototypes in Three.js (`shahre-farsh-basement`) & Godot 4 (`the-facility-horror`), LLVM JIT experiments (`holyc-llvm-jit`), and Windows utilities (`os-cursor-studio`).
 - 🇮🇷 **Persian-first.** Native Persian support (`fa_IR`, RTL, Vazirmatn) and bilingual docs across projects.
 - 🎨 **Aesthetic.** Neon green (`#00FF9C`) on obsidian (`#0d1117`) everywhere.
 
@@ -45,9 +45,9 @@
 
 | Domain | Stack |
 |:---|:---|
-| **Languages** | ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=00FF9C) ![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC) ![Go](https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00ADD8) ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF9C) ![PowerShell](https://img.shields.io/badge/PowerShell-0d1117?style=for-the-badge&logo=powershell&logoColor=5391FE) ![C#](https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=csharp&logoColor=239120) |
-| **OS & Low-Level** | ![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624) ![Arch](https://img.shields.io/badge/Arch_Linux-0d1117?style=for-the-badge&logo=arch-linux&logoColor=1793D1) ![Debian](https://img.shields.io/badge/Debian-0d1117?style=for-the-badge&logo=debian&logoColor=A81D33) ![Alpine](https://img.shields.io/badge/Alpine_Linux-0d1117?style=for-the-badge&logo=alpinelinux&logoColor=0D597F) ![QEMU](https://img.shields.io/badge/QEMU-0d1117?style=for-the-badge&logo=qemu&logoColor=FF6600) ![Windows](https://img.shields.io/badge/Windows-0d1117?style=for-the-badge&logo=windows&logoColor=0078D6) ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032) |
-| **UI, 3D & Distro Tools** | ![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&labelColor=0d1117) ![COSMIC](https://img.shields.io/badge/COSMIC-00FF9C?style=for-the-badge&labelColor=0d1117) ![Three.js](https://img.shields.io/badge/Three.js-0d1117?style=for-the-badge&logo=threedotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-0d1117?style=for-the-badge&logo=vite&logoColor=646CFF) ![Godot](https://img.shields.io/badge/Godot_4-0d1117?style=for-the-badge&logo=godotengine&logoColor=478CBF) ![egui](https://img.shields.io/badge/egui-8957e5?style=for-the-badge&labelColor=0d1117) ![live-build](https://img.shields.io/badge/live--build-2ea043?style=for-the-badge&labelColor=0d1117) ![BusyBox](https://img.shields.io/badge/BusyBox-f5a623?style=for-the-badge&labelColor=0d1117) |
+| **Languages** | ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=00FF9C) ![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC) ![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C) ![Go](https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00ADD8) ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF9C) ![PowerShell](https://img.shields.io/badge/PowerShell-0d1117?style=for-the-badge&logo=powershell&logoColor=5391FE) |
+| **OS, Kernel & Net** | ![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624) ![Arch](https://img.shields.io/badge/Arch_Linux-0d1117?style=for-the-badge&logo=arch-linux&logoColor=1793D1) ![Debian](https://img.shields.io/badge/Debian-0d1117?style=for-the-badge&logo=debian&logoColor=A81D33) ![Alpine](https://img.shields.io/badge/Alpine_Linux-0d1117?style=for-the-badge&logo=alpinelinux&logoColor=0D597F) ![OpenWrt](https://img.shields.io/badge/OpenWrt-0d1117?style=for-the-badge&logo=openwrt&logoColor=00B5E2) ![QEMU](https://img.shields.io/badge/QEMU-0d1117?style=for-the-badge&logo=qemu&logoColor=FF6600) ![Windows](https://img.shields.io/badge/Windows-0d1117?style=for-the-badge&logo=windows&logoColor=0078D6) ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032) |
+| **UI, 3D & Tooling** | ![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&labelColor=0d1117) ![COSMIC](https://img.shields.io/badge/COSMIC-00FF9C?style=for-the-badge&labelColor=0d1117) ![Three.js](https://img.shields.io/badge/Three.js-0d1117?style=for-the-badge&logo=threedotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-0d1117?style=for-the-badge&logo=vite&logoColor=646CFF) ![Godot](https://img.shields.io/badge/Godot_4-0d1117?style=for-the-badge&logo=godotengine&logoColor=478CBF) ![LLVM](https://img.shields.io/badge/LLVM-262D3A?style=for-the-badge&logo=llvm&logoColor=white) ![live-build](https://img.shields.io/badge/live--build-2ea043?style=for-the-badge&labelColor=0d1117) ![BusyBox](https://img.shields.io/badge/BusyBox-f5a623?style=for-the-badge&labelColor=0d1117) |
 
 ---
 
@@ -82,13 +82,13 @@
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/s-i-k-i-m/sokho-package-manager">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=s-i-k-i-m&repo=sokho-package-manager&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9&border_color=1b3a2d" alt="sokho-package-manager" />
+      <a href="https://github.com/s-i-k-i-m/openwrt-captive-portal">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=s-i-k-i-m&repo=openwrt-captive-portal&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9&border_color=1b3a2d" alt="openwrt-captive-portal" />
       </a>
     </td>
     <td>
-      <a href="https://github.com/s-i-k-i-m/sokho-finder">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=s-i-k-i-m&repo=sokho-finder&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9&border_color=1b3a2d" alt="sokho-finder" />
+      <a href="https://github.com/s-i-k-i-m/sokho-package-manager">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=s-i-k-i-m&repo=sokho-package-manager&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9&border_color=1b3a2d" alt="sokho-package-manager" />
       </a>
     </td>
   </tr>
@@ -97,16 +97,19 @@
 | | Project | Description | Stack | Docs |
 |:-:|:---|:---|:-:|:-:|
 | 🐚 | [**sokho-shell**](https://github.com/s-i-k-i-m/sokho-shell) | Zero-dependency custom Windows shell (`std` + Win32 FFI): syntax highlighting, Fish-style autosuggestions, themes (`catppuccin`, `tokyo-night`, `dracula`, `gruvbox`), `z` jumping & `sysinfo`. | `Rust` | [EN](https://github.com/s-i-k-i-m/sokho-shell/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/sokho-shell/blob/main/README.fa.md) |
-| 📦 | [**sokho-package-manager**](https://github.com/s-i-k-i-m/sokho-package-manager) | Windows package manager (`search` / `install` / `uninstall` / `list`), SHA-256 verified, CLI + `egui` GUI. | `Rust` | [EN](https://github.com/s-i-k-i-m/sokho-package-manager/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/sokho-package-manager/blob/main/README.fa.md) |
+| 📦 | [**sokho-package-manager**](https://github.com/s-i-k-i-m/sokho-package-manager) | Windows package manager (`search` / `install` / `uninstall` / `list`), SHA-256 verified, CLI + native Win32 GUI. | `Rust` | [EN](https://github.com/s-i-k-i-m/sokho-package-manager/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/sokho-package-manager/blob/main/README.fa.md) |
 | 🔍 | [**sokho-finder**](https://github.com/s-i-k-i-m/sokho-finder) | Modular OSINT intelligence toolkit (`v0.3.0`) for usernames, emails, domains, IPs, phones & local files. | `Python` | [EN](https://github.com/s-i-k-i-m/sokho-finder/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/sokho-finder/blob/main/README.fa.md) |
 | 👻 | [**sokho-phantom**](https://github.com/s-i-k-i-m/sokho-phantom) | Harmless Windows hacker-terminal simulation — offline only, zero network or data access. | `Rust` | [EN](https://github.com/s-i-k-i-m/sokho-phantom/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/sokho-phantom/blob/main/README.fa.md) |
 | 🧠 | [**myos-3**](https://github.com/s-i-k-i-m/myos-3) | **MyOS 3.0** — 32-bit x86 hobby OS from scratch: preemptive ring-3 kernel, paging, ramdisk, window manager & shell. | `C · ASM` | [EN](https://github.com/s-i-k-i-m/myos-3/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/myos-3/blob/main/README.fa.md) |
 | 📡 | [**airchat-os**](https://github.com/s-i-k-i-m/airchat-os) | Alpine Linux + Go appliance OS turning old x86/x64 laptops into a standalone Wi-Fi AP + Captive Portal local chat hub. | `Go · sh` | [Docs](https://github.com/s-i-k-i-m/airchat-os/blob/main/README.md) |
+| 🛡️ | [**openwrt-captive-portal**](https://github.com/s-i-k-i-m/openwrt-captive-portal) | Self-contained OpenWrt (`fw4`/`nftables`) captive portal with per-account data quotas, admin panel & ISO builder. | `sh · OpenWrt` | [EN](https://github.com/s-i-k-i-m/openwrt-captive-portal/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/openwrt-captive-portal/blob/main/README.fa.md) |
 | 🌸 | [**yoru-os**](https://github.com/s-i-k-i-m/yoru-os) | Custom Arch Linux (`archiso`) + Hyprland (`Ninomae-Shell` / Quickshell) live & installable OS with dedicated NVIDIA support. | `Arch · sh` | [FA](https://github.com/s-i-k-i-m/yoru-os/blob/main/README.md) |
 | 🌌 | [**neonvoid-linux**](https://github.com/s-i-k-i-m/neonvoid-linux) | Arch + COSMIC Wayland live ISO featuring neon-green hacker theme, global tiling & `greetd` autologin. | `sh` | [EN](https://github.com/s-i-k-i-m/neonvoid-linux/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/neonvoid-linux/blob/main/README.fa.md) |
 | 💠 | [**sikim-os**](https://github.com/s-i-k-i-m/sikim-os) | Debian 13 *"trixie"* + XFCE live ISO (hybrid BIOS/UEFI) with full Persian support & optional KDE flavor. | `sh` | [EN](https://github.com/s-i-k-i-m/sikim-os/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/sikim-os/blob/main/README.fa.md) |
 | 🧱 | [**custom-debian-os**](https://github.com/s-i-k-i-m/custom-debian-os) | Reproducible Debian 12 live ISO with an 8-step `live-build` pipeline, branding hooks & preseed. | `sh` | [EN](https://github.com/s-i-k-i-m/custom-debian-os/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/custom-debian-os/blob/main/README.fa.md) |
 | 🐧 | [**my-custom-os**](https://github.com/s-i-k-i-m/my-custom-os) | Minimal bootable Linux from scratch: BusyBox + Linux kernel + custom `init` → `initramfs.cpio.gz`. | `C · sh` | [EN](https://github.com/s-i-k-i-m/my-custom-os/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/my-custom-os/blob/main/README.fa.md) |
+| 🗜️ | [**shrink**](https://github.com/s-i-k-i-m/shrink) | Custom `.shrink` container archive format (JSON manifest + XZ stream) with integrity verification, CLI & local web UI. | `Python` | [EN](https://github.com/s-i-k-i-m/shrink/blob/main/README.md) · [FA](https://github.com/s-i-k-i-m/shrink/blob/main/README.fa.md) |
+| ⚡ | [**holyc-llvm-jit**](https://github.com/s-i-k-i-m/holyc-llvm-jit) | Minimal C + C++ LLVM JIT `ExecutionEngine` prototype for compiling & invoking native functions. | `C · C++` | [EN](https://github.com/s-i-k-i-m/holyc-llvm-jit/blob/main/README.md) |
 | 🖱️ | [**os-cursor-studio**](https://github.com/s-i-k-i-m/os-cursor-studio) | Interactive Windows cursor studio & live playground with 12 OS cursor packs (`.cur` / `.ani`) & auto-backup. | `Python` | [FA](https://github.com/s-i-k-i-m/os-cursor-studio/blob/main/README.md) |
 | 🧶 | [**shahre-farsh-basement**](https://github.com/s-i-k-i-m/shahre-farsh-basement) | PSX lo-fi first-person psychological horror prototype built with Three.js & Vite. | `JS · Three.js` | [EN](https://github.com/s-i-k-i-m/shahre-farsh-basement/blob/main/README.md) · [Story](https://github.com/s-i-k-i-m/shahre-farsh-basement/blob/main/STORY_SHAHRE_FARSH.md) |
 | 🔦 | [**the-facility-horror**](https://github.com/s-i-k-i-m/the-facility-horror) | First-person 3D survival horror game built in Godot 4 — find three keys in the dark and escape. | `Godot 4` | [FA](https://github.com/s-i-k-i-m/the-facility-horror/blob/main/README.md) |
@@ -144,11 +147,11 @@
 
 <div dir="rtl">
 
-سلام! من **فربد** (`@s-i-k-i-m`) هستم — برنامه‌نویس سیستم، سازندهٔ توزیع‌های لینوکس و توسعه‌دهندهٔ ابزارهایی که ترجیح می‌دهد همه‌چیز را **از صفر** بسازد؛ از کرنل ۳۲بیتی x86 و شل ویندوزی با Rust خالص گرفته تا سیستم‌عامل‌های لایو، ابزارهای OSINT و بازی‌های ترسناک مستقل.
+سلام! من **فربد** (`@s-i-k-i-m`) هستم — برنامه‌نویس سیستم، سازندهٔ توزیع‌های لینوکس و توسعه‌دهندهٔ ابزارهایی که ترجیح می‌دهد همه‌چیز را **از صفر** بسازد؛ از کرنل ۳۲بیتی x86 و شل ویندوزی با Rust خالص گرفته تا پورتال OpenWrt، فرمت فشرده‌سازی اختصاصی، سیستم‌عامل‌های لایو و بازی‌های ترسناک مستقل.
 
-- 🦀 **اولویت با Rust:** ساخت ابزارهای سریع و بدون وابستگی خارجی مثل [`sokho-shell`](https://github.com/s-i-k-i-m/sokho-shell) و [`sokho-package-manager`](https://github.com/s-i-k-i-m/sokho-package-manager).
-- 🧠 **هسته و سیستم‌عامل:** توسعهٔ کرنل و دسکتاپ دست‌نویس [`myos-3`](https://github.com/s-i-k-i-m/myos-3)، سیستم‌عامل چت آفلاین و اکسس‌پوینت [`airchat-os`](https://github.com/s-i-k-i-m/airchat-os) با Go و Alpine، و توزیع‌های [`yoru-os`](https://github.com/s-i-k-i-m/yoru-os)، [`neonvoid-linux`](https://github.com/s-i-k-i-m/neonvoid-linux) و [`sikim-os`](https://github.com/s-i-k-i-m/sikim-os).
-- 🔍 **ابزارهای کاربردی و ویندوز:** ابزار OSINT ماژولار [`sokho-finder`](https://github.com/s-i-k-i-m/sokho-finder) و برنامهٔ تغییر و تست زندهٔ کرسرهای سیستم‌عامل‌ها [`os-cursor-studio`](https://github.com/s-i-k-i-m/os-cursor-studio).
+- 🦀 **اولویت با Rust:** ساخت ابزارهای سریع و سبک مثل [`sokho-shell`](https://github.com/s-i-k-i-m/sokho-shell) و [`sokho-package-manager`](https://github.com/s-i-k-i-m/sokho-package-manager) (CLI + رابط بومی Win32).
+- 🧠 **هسته و سیستم‌عامل:** توسعهٔ کرنل دست‌نویس [`myos-3`](https://github.com/s-i-k-i-m/myos-3)، سیستم‌عامل چت آفلاین [`airchat-os`](https://github.com/s-i-k-i-m/airchat-os)، توزیع‌های [`yoru-os`](https://github.com/s-i-k-i-m/yoru-os)، [`neonvoid-linux`](https://github.com/s-i-k-i-m/neonvoid-linux) و [`sikim-os`](https://github.com/s-i-k-i-m/sikim-os).
+- 🛡️ **شبکه، ابزار و فرمت اختصاصی:** کپتیو پورتال [`openwrt-captive-portal`](https://github.com/s-i-k-i-m/openwrt-captive-portal) با سهمیهٔ حجم (`nftables`)، ابزار OSINT [`sokho-finder`](https://github.com/s-i-k-i-m/sokho-finder)، فرمت فشرده‌سازی [`shrink`](https://github.com/s-i-k-i-m/shrink) و [`os-cursor-studio`](https://github.com/s-i-k-i-m/os-cursor-studio).
 - 🎮 **بازی‌های ترسناک لو-فای:** نمونهٔ ترسناک PSX [`shahre-farsh-basement`](https://github.com/s-i-k-i-m/shahre-farsh-basement) با Three.js و بازی اول‌شخص [`the-facility-horror`](https://github.com/s-i-k-i-m/the-facility-horror) با Godot 4.
 - 🇮🇷 **پشتیبانی بومی فارسی:** تمرکز بر پشتیبانی واقعی از فارسی (`fa_IR`، فونت وزیرمتن، RTL) و تم سبز نئون هکری (`#00FF9C`).
 
@@ -159,9 +162,11 @@
 | [**sokho-shell**](https://github.com/s-i-k-i-m/sokho-shell/blob/main/README.fa.md) | شل ویندوزی با Rust خالص (`std` + Win32 FFI)، تم‌های زنده، تکمیل خودکار و پیشنهاد شبحی | `Rust` |
 | [**myos-3**](https://github.com/s-i-k-i-m/myos-3/blob/main/README.fa.md) | سیستم‌عامل ۳۲بیتی x86 از صفر با کرنل ring-3، حافظه صفحه‌ای، مدیریت پنجره و شل | `C · ASM` |
 | [**airchat-os**](https://github.com/s-i-k-i-m/airchat-os/blob/main/README.md) | سیستم‌عامل سبک Alpine + Go برای تبدیل لپ‌تاپ قدیمی به اکسس‌پوینت و چت محلی Captive Portal | `Go · sh` |
+| [**openwrt-captive-portal**](https://github.com/s-i-k-i-m/openwrt-captive-portal/blob/main/README.fa.md) | پورتال احراز هویت و سهمیه‌بندی ترافیک برای OpenWrt (`fw4`/`nftables`) + بیلدر ISO | `sh · OpenWrt` |
 | [**yoru-os**](https://github.com/s-i-k-i-m/yoru-os/blob/main/README.md) | توزیع اختصاصی Arch + Hyprland (`Ninomae-Shell`) با پشتیبانی انویدیا و نصب آفلاین | `Arch · sh` |
+| [**shrink**](https://github.com/s-i-k-i-m/shrink/blob/main/README.fa.md) | فرمت فشرده‌سازی اختصاصی `.shrink` با مانیفست JSON، جریان XZ، وب‌اپ و CLI | `Python` |
 | [**sokho-finder**](https://github.com/s-i-k-i-m/sokho-finder/blob/main/README.fa.md) | ابزار ماژولار OSINT برای بررسی نام کاربری، ایمیل، دامنه، IP و فایل‌های محلی | `Python` |
-| [**sokho-package-manager**](https://github.com/s-i-k-i-m/sokho-package-manager/blob/main/README.fa.md) | پکیج‌منیجر ویندوزی با بررسی هش `SHA-256`، نسخهٔ خط فرمان و رابط گرافیکی `egui` | `Rust` |
+| [**sokho-package-manager**](https://github.com/s-i-k-i-m/sokho-package-manager/blob/main/README.fa.md) | پکیج‌منیجر ویندوزی با بررسی هش `SHA-256`، نسخهٔ خط فرمان و رابط بومی Win32 | `Rust` |
 | [**os-cursor-studio**](https://github.com/s-i-k-i-m/os-cursor-studio/blob/main/README.md) | استودیوی پیش‌نمایش و اعمال ۱۲ بستهٔ کرسر سیستم‌عامل‌های کلاسیک و مدرن روی ویندوز | `Python` |
 | [**shahre-farsh-basement**](https://github.com/s-i-k-i-m/shahre-farsh-basement) | بازی ترسناک روان‌شناختی با گرافیک رترو PSX در زیرزمین شهر فرش | `Three.js` |
 | [**the-facility-horror**](https://github.com/s-i-k-i-m/the-facility-horror/blob/main/README.md) | بازی ترسناک سه‌بعدی اول‌شخص ساخته‌شده با Godot 4 | `Godot 4` |
